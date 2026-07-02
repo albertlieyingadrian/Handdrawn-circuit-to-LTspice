@@ -1,12 +1,18 @@
 # Third-Party Components and Attribution
 
-This portfolio repository contains only the recovered top-level orchestration code,
-sample artifacts, and documentation required to explain the project.
+## Upstream Baseline and Representative Demo Assets
 
-The original project integrated or built upon:
+This repository uses representative demo assets associated with the upstream
+[`mputak/circuitrecognition`](https://github.com/mputak/circuitrecognition)
+baseline to make the recognition-to-schematic workflow easy to inspect.
+
+The files under `samples/` are retained as representative integration artifacts.
+They are not presented as a newly collected standalone benchmark dataset.
+
+## External Components Referenced by the Original Project
 
 - Ultralytics YOLOv5 / YOLOv8 for component detection
-- mputak/circuitrecognition-based logic for LTspice schematic generation
+- `mputak/circuitrecognition` for baseline circuit-recognition and LTspice-generation logic
 - Masala-CHAI-related modules for LLM-assisted SPICE netlist generation
 
 Third-party source trees, pretrained weights, datasets, and API credentials are
