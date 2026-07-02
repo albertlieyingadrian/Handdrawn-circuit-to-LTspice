@@ -1,0 +1,25 @@
+{
+  "timestamp": "20251119_234440",
+  "input": "images/trytry2025_07_25_180210.jpg",
+  "model": "v1_yolov8",
+  "image_size": [
+    588,
+    744,
+    3
+  ],
+  "components": 7,
+  "junctions": 6,
+  "by_class": {
+    "Voltage_Source": 1,
+    "Resistor": 3,
+    "Capacitor": 3
+  },
+  "outputs": {
+    "yolo_detection": "yolo_detection.png",
+    "detections": "detections.json",
+    "junctions": "junctions.json",
+    "asc": "ltspice_final.asc",
+    "netlist": "spice.txt",
+    "semantic": "semantic_analysis.json"
+  }
+}

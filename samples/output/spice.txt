@@ -1,0 +1,20 @@
+* Schematic interpreted from image
+
+* Nodes:
+* 0  = bottom left long horizontal wire (ground)
+* n1 = top of V1 (left of series resistor)
+* n2 = between left resistor and left capacitor
+* n3 = central junction (left capacitor to two vertical resistors)
+* n4 = top node (top of upper central resistor, top-right corner)
+* n6 = bottom-right node (right of bottom capacitor, bottom of right vertical capacitor)
+
+V1 n1 0 DC 1
+R1 n1 n2 1k
+C1 n2 n3 1u
+R2 n4 n3 1k
+R3 n3 0 1k
+C3 0 n6 1u
+C2 n6 n4 1u
+
+*.op
+.end

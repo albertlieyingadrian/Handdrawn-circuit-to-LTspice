@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+config_local.py
+
+# Model weights and datasets
+weights/
+datasets/
+data/
+*.pt
+*.onnx
+*.engine
+
+# External source trees not redistributed in this portfolio snapshot
+yolov5/
+mputak/
+masala/
+
+# Generated or temporary artifacts
+results/
+runs/
+outputs/
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

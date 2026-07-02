@@ -1,0 +1,10 @@
+# Core dependencies referenced by the recovered orchestration layer.
+# This file is not sufficient for a full standalone run because model weights
+# and third-party source modules are intentionally excluded.
+
+numpy
+opencv-python
+torch
+ultralytics
+Pillow
+pandas
