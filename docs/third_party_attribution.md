@@ -1,22 +1,31 @@
-# Third-Party Components and Attribution
+# Third-Party Attribution
 
-## Upstream Baseline and Representative Demo Assets
+## Purpose of This Repository
 
-This repository uses representative demo assets associated with the upstream
-[`mputak/circuitrecognition`](https://github.com/mputak/circuitrecognition)
-baseline to make the recognition-to-schematic workflow easy to inspect.
+This repository is a portfolio-oriented snapshot of a team project. It documents integration work and selected recovered orchestration code.
 
-The files under `samples/` are retained as representative integration artifacts.
-They are not presented as a newly collected standalone benchmark dataset.
+It is not a redistribution package for external source code, trained weights, datasets, or APIs.
 
-## External Components Referenced by the Original Project
+## Referenced External Components
 
-- Ultralytics YOLOv5 / YOLOv8 for component detection
-- `mputak/circuitrecognition` for baseline circuit-recognition and LTspice-generation logic
-- Masala-CHAI-related modules for LLM-assisted SPICE netlist generation
+- YOLOv5 and YOLOv8 object-detection ecosystems
+- mputak/circuitrecognition-style schematic-generation baseline
+- Masala-CHAI-related LLM-assisted SPICE netlist-generation modules
+- LTspice-compatible schematic and SPICE formats
 
-Third-party source trees, pretrained weights, datasets, and API credentials are
-not redistributed in this repository.
+## Not Included
 
-Any future public release of derived source code should be reviewed against the
-original upstream licenses and attribution requirements.
+The following are intentionally excluded from this repository:
+
+- Upstream source trees
+- Model weights
+- Datasets and benchmark images
+- API credentials
+- External service configuration
+- Sample inputs or outputs with unresolved redistribution status
+
+## Attribution Principle
+
+All external components remain subject to their original authors, repositories, licenses, and usage conditions.
+
+This repository claims authorship only for the documented integration, experiment organization, interface adaptation, and portfolio-oriented recovery work.

@@ -1,24 +1,31 @@
 # Recovery Scope
 
-This repository was assembled from a recovered project snapshot.
+## Repository Type
 
-## Available
+This is a curated portfolio snapshot of a recovered team project.
 
-- Top-level pipeline orchestration code
-- Representative integration artifacts
-- LTspice schematic output
-- SPICE netlist output
-- Documentation of project scope and experiment plans
+The goal is to communicate the system architecture, integration scope, and experimental direction without redistributing unavailable or third-party project assets.
 
-## Not Included in the Recovered Snapshot
+## Included
 
-- Original trained weights
-- Full external dependency directories
-- Original semantic classifier implementation
-- Tkinter client-server GUI source
-- Full experiment logs and plots
+- Recovered top-level pipeline orchestration code
+- Portfolio documentation
+- Dependency reference list
+- Third-party attribution notes
 
-The original project included semantic-analysis and real-time GUI work, but the
-source files required to reproduce those stages were not present in the recovered
-snapshot. This repository is therefore a transparent portfolio and architecture
-record rather than a one-command reproducible release.
+## Intentionally Excluded
+
+- Detector weights
+- Training datasets
+- Third-party source folders
+- API keys and local configuration
+- Server paths and machine-specific scripts
+- Original GUI source
+- Original semantic-classifier source
+- Sample assets with unresolved redistribution status
+
+## Reproducibility Note
+
+The original project was developed in an environment containing additional dependencies and private project assets.
+
+Therefore, this snapshot should be interpreted as an architectural and integration record rather than a turnkey executable release.
